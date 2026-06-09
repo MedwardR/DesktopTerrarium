@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<UseWPF>true</UseWPF>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Ambient\Ambient.Frontend.WindowsHybrid\Ambient.Frontend.WindowsHybrid.csproj" />
+	  <ProjectReference Include="..\Ambient\Ambient.Backend\Ambient.Backend.csproj" />
+	</ItemGroup>
+
+</Project>
